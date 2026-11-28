@@ -1,4 +1,5 @@
- fun fact im intp😄<br>ask me about front-end and back-end 💬
+ 16 y/o developer | INTP
+ Ask me about Front-end, Back-end & React Native
 
 
 ## 🌐 Socials [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arefkyar@gmail.com) 
