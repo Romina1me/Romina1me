@@ -1,5 +1,5 @@
- 16 y/o developer
- Ask me about Front-end, Back-end & React Native
+16 y/o developer<br>
+Ask me about Front-end, Back-end & React Native
 
 
 ## 🌐 Socials [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arefkyar@gmail.com) 
