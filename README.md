@@ -1,4 +1,4 @@
- 16 y/o developer | INTP
+ 16 y/o developer
  Ask me about Front-end, Back-end & React Native
 
 
